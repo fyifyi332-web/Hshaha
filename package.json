@@ -1,0 +1,15 @@
+{
+  "name": "forma-design-school",
+  "version": "1.0.0",
+  "description": "Платформа продажи онлайн-курса по дизайну",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "node --watch server/server.js"
+  },
+  "engines": { "node": ">=22.5" },
+  "dependencies": {
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
